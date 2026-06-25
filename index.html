@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Tasnim Solution - Services informatiques, digitaux et bureautiques à Afir. Mémoires, création web, CV, paiements électroniques, services étudiants.">
+  <meta name="keywords" content="informatique, bureautique, web, mémoires, CV, paiements, Afir, Algérie, services étudiants">
+  <meta name="author" content="Tasnim Solution">
+  <meta name="robots" content="index, follow">
+  <link rel="stylesheet" href="style.css">
+  <title>Tasnim Solution | Services Informatiques & Digitaux</title>
+  
+  <!-- Pas de CSS ajouté - structure HTML uniquement -->
+</head>
+<body>
+  <!-- ====== SPRITE SVG ICÔNES ====== -->
+<svg style="display:none;" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- 📝 Mémoires / Document -->
+    <symbol id="icon-doc" viewBox="0 0 24 24">
+      <path d="M6 2h8l6 6v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4a2 2 0 012-2zm7 1.5V9h5.5L13 3.5zM7 13v2h10v-2H7zm0 4v2h10v-2H7z"/>
+    </symbol>
+
+    <!-- 🎓 Universitaire / Étudiant -->
+    <symbol id="icon-grad" viewBox="0 0 24 24">
+      <path d="M12 3L1 9l11 6 11-6-11-6zm0 11.5L5 11.1v4.3l7 3.6 7-3.6v-4.3l-7 3.4z"/>
+    </symbol>
+
+    <!-- 🌐 Web / Digital -->
+    <symbol id="icon-globe" viewBox="0 0 24 24">
+      <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+    </symbol>
+
+    <!-- 💳 Paiement / Carte -->
+    <symbol id="icon-card" viewBox="0 0 24 24">
+      <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4v-4h16v4zm0-6H4V6h16v6z"/>
+    </symbol>
+
+    <!-- 📊 Présentation / Chart -->
+    <symbol id="icon-chart" viewBox="0 0 24 24">
+      <path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/>
+    </symbol>
+
+    <!-- 💻 Ordinateur -->
+    <symbol id="icon-pc" viewBox="0 0 24 24">
+      <path d="M20 18c1.1 0 1.99-.9 1.99-2L22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/>
+    </symbol>
+
+    <!-- ✂️ Découpe / Ciseaux -->
+    <symbol id="icon-cut" viewBox="0 0 24 24">
+      <path d="M9.64 7.64c.23-.5.36-1.05.36-1.64 0-2.21-1.79-4-4-4S2 3.79 2 6s1.79 4 4 4c.59 0 1.14-.13 1.64-.36L10 12l-2.36 2.36C7.14 14.13 6.59 14 6 14c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4c0-.59-.13-1.14-.36-1.64L12 14l7 7h3v-1L9.64 7.64zM6 8c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm0 12c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm6-7.5c-.28 0-.5-.22-.5-.5s.22-.5.5-.5.5.22.5.5-.22.5-.5.5zM19 3l-6 6 2 2 7-7V3z"/>
+    </symbol>
+
+    <!-- 💬 WhatsApp -->
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </symbol>
+
+    <!-- 📞 Téléphone -->
+    <symbol id="icon-phone" viewBox="0 0 24 24">
+      <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+    </symbol>
+
+    <!-- ✉️ Email -->
+    <symbol id="icon-mail" viewBox="0 0 24 24">
+      <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+    </symbol>
+
+    <!-- 📸 Instagram -->
+    <symbol id="icon-instagram" viewBox="0 0 24 24">
+      <path d="M7.75 2h8.5C19.58 2 22 4.42 22 7.75v8.5C22 19.58 19.58 22 16.25 22h-8.5C4.42 22 2 19.58 2 16.25v-8.5C2 4.42 4.42 2 7.75 2zm0 1.5C5.73 3.5 3.5 5.73 3.5 7.75v8.5c0 2.02 2.23 4.25 4.25 4.25h8.5c2.02 0 4.25-2.23 4.25-4.25v-8.5c0-2.02-2.23-4.25-4.25-4.25h-8.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 1.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7zm5.75-1a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5z"/>
+    </symbol>
+
+    <!-- 📘 Facebook -->
+    <symbol id="icon-facebook" viewBox="0 0 24 24">
+      <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878V14.89h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+    </symbol>
+
+    <!-- 📍 Localisation -->
+    <symbol id="icon-location" viewBox="0 0 24 24">
+      <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/>
+    </symbol>
+
+    <!-- 🕒 Horaires -->
+    <symbol id="icon-clock" viewBox="0 0 24 24">
+      <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+    </symbol>
+  </defs>
+</svg>
+
+  <!-- En-tête principal -->
+  <header>
+    <div class="container nav">
+      <a href="#home" class="brand" aria-label="Tasnim Solution - Accueil">
+        <div>
+          <div>Tasnim Solution</div>
+          <small>Services digitaux & informatiques</small>
+        </div>
+      </a>
+
+      <button class="mobile-menu" id="menuToggle" aria-label="Menu" aria-expanded="false">Menu</button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+        <a href="#services">Services</a>
+        <a href="#contacts">Contacts</a>
+        <a href="#location">Emplacement</a>
+        <a href="#cta">Devis</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contenu principal -->
+  <main>
+    
+    <!-- Section Héro (Accueil) -->
+    <section id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="dot" aria-hidden="true"></span>
+            Cyber, bureautique, web, paiements & services étudiants
+          </div>
+          <h1>Votre espace digital <span>moderne</span> à Afir</h1>
+          <p>
+            Tasnim Solution vous accompagne pour les mémoires, présentations, textes, CV,
+            applications web, inscriptions, paiements électroniques et services informatiques.
+            Une solution professionnelle, rapide et accessible.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/213670880739" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a class="btn btn-secondary" href="#contacts">Voir les contacts</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+  <div class="mini-top">
+    <span>Disponible maintenant</span>
+    <span>Afir</span>
+  </div>
+  <div class="hero-list">
+    
+    <!-- Mémoires & textes -->
+    <div class="hero-item">
+      <div class="hero-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24">
+          <use href="#icon-doc"/>
+        </svg>
+      </div>
+      <div>
+        <strong>Mémoires & textes</strong>
+        <div>Rédaction, mise en page, correction et impression.</div>
+      </div>
+    </div>
+
+    <!-- Services étudiants -->
+    <div class="hero-item">
+      <div class="hero-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24">
+          <use href="#icon-grad"/>
+        </svg>
+      </div>
+      <div>
+        <strong>Services étudiants</strong>
+        <div>Inscriptions, présentations, CV, documents universitaires.</div>
+      </div>
+    </div>
+
+    <!-- Web & digital -->
+    <div class="hero-item">
+      <div class="hero-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24">
+          <use href="#icon-globe"/>
+        </svg>
+      </div>
+      <div>
+        <strong>Web & digital</strong>
+        <div>Sites web, landing pages, solutions en ligne.</div>
+      </div>
+    </div>
+
+    <!-- Paiements électroniques -->
+    <div class="hero-item">
+      <div class="hero-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24">
+          <use href="#icon-card"/>
+        </svg>
+      </div>
+      <div>
+        <strong>Paiements électroniques</strong>
+        <div>Services via Edahabia / CIB selon vos besoins.</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+      </div>
+    </section>
+
+    <!-- Section Services -->
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <span>Nos services</span>
+          <h2>Des prestations utiles, rapides et professionnelles</h2>
+          <p>
+            Une offre complète pour les étudiants, les particuliers, les professionnels et les commerçants.
+          </p>
+        </div>
+
+        <div class="services-grid">
+  
+  <!-- Mémoires & bureautique -->
+  <article class="card">
+    <div class="card-icon" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24">
+        <use href="#icon-doc"/>
+      </svg>
+    </div>
+    <h3>Mémoires & bureautique</h3>
+    <p>Nous prenons en charge la rédaction, la mise en page et la préparation professionnelle de vos documents.</p>
+    <ul>
+      <li>Mémoires et rapports</li>
+      <li>Saisie et correction de textes</li>
+      <li>Impression et préparation finale</li>
+    </ul>
+  </article>
+
+  <!-- Présentations & CV -->
+  <article class="card">
+    <div class="card-icon" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24">
+        <use href="#icon-chart"/>
+      </svg>
+    </div>
+    <h3>Présentations & CV</h3>
+    <p>Des supports modernes et soignés pour vos études, votre recherche d'emploi ou vos projets.</p>
+    <ul>
+      <li>PowerPoint professionnel</li>
+      <li>CV moderne et ATS-friendly</li>
+      <li>Lettres et documents officiels</li>
+    </ul>
+  </article>
+
+  <!-- Création web -->
+  <article class="card">
+    <div class="card-icon" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24">
+        <use href="#icon-globe"/>
+      </svg>
+    </div>
+    <h3>Création web</h3>
+    <p>Des solutions digitales adaptées à votre activité, avec un style moderne et responsive.</p>
+    <ul>
+      <li>Landing pages</li>
+      <li>Sites vitrines</li>
+      <li>Applications web</li>
+    </ul>
+  </article>
+
+  <!-- Services universitaires -->
+  <article class="card">
+    <div class="card-icon" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24">
+        <use href="#icon-grad"/>
+      </svg>
+    </div>
+    <h3>Services universitaires</h3>
+    <p>Un accompagnement pratique pour faciliter les démarches des étudiants et universitaires.</p>
+    <ul>
+      <li>Inscriptions et démarches</li>
+      <li>Préparation de dossiers</li>
+      <li>Assistance numérique</li>
+    </ul>
+  </article>
+
+  <!-- Paiement électronique -->
+  <article class="card">
+    <div class="card-icon" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24">
+        <use href="#icon-card"/>
+      </svg>
+    </div>
+    <h3>Paiement électronique</h3>
+    <p>Des services rapides pour plusieurs besoins du quotidien avec un accompagnement simple.</p>
+    <ul>
+      <li>Paiements via Edahabia / CIB</li>
+      <li>Achats en ligne</li>
+      <li>Services administratifs utiles</li>
+    </ul>
+  </article>
+
+  <!-- Découpe & personnalisation -->
+  <article class="card">
+    <div class="card-icon" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24">
+        <use href="#icon-cut"/>
+      </svg>
+    </div>
+    <h3>Découpe & personnalisation</h3>
+    <p>Exploitez aussi votre activité de personnalisation grâce au plotter pour des créations visuelles.</p>
+    <ul>
+      <li>Stickers et signalétique</li>
+      <li>Décoration vitrines</li>
+      <li>Marquage simple</li>
+    </ul>
+  </article>
+
+</div>
+        <div class="stats">
+          <div class="stat-box">
+            <strong>100%</strong>
+            <span>Style moderne</span>
+          </div>
+          <div class="stat-box">
+            <strong>Rapide</strong>
+            <span>Traitement efficace</span>
+          </div>
+          <div class="stat-box">
+            <strong>Pro</strong>
+            <span>Présentation soignée</span>
+          </div>
+          <div class="stat-box">
+            <strong>Local</strong>
+            <span>Basé à Afir</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Contacts -->
+    <section id="contacts">
+      <div class="container">
+        <div class="section-head">
+          <span>Contacts</span>
+          <h2>Tous vos liens au même endroit</h2>
+          <p>
+            Ajoutez ici vos vrais liens pour WhatsApp, téléphone, Instagram, Facebook, email et site web.
+          </p>
+        </div>
+
+        <div class="contacts-grid">
+          <a class="card" href="https://wa.me/213670880739" target="_blank" rel="noopener noreferrer">
+            <div class="card-icon" aria-hidden="true">💬</div>
+            <h3>WhatsApp</h3>
+            <p>Contact direct pour renseignements, commandes et devis rapides.</p>
+          </a>
+
+          <a class="card" href="tel:+2130670880739">
+            <div class="card-icon" aria-hidden="true">📞</div>
+            <h3>Téléphone</h3>
+            <p>Appelez-nous directement pour toute demande urgente.</p>
+          </a>
+
+          <a class="card" href="mailto:tasnimsolution25@gmail.com">
+            <div class="card-icon" aria-hidden="true">✉️</div>
+            <h3>Email</h3>
+            <p>Envoyez vos fichiers, demandes de devis ou informations complémentaires.</p>
+          </a>
+
+          <a class="card" href="https://www.instagram.com/tasnimsolution/" target="_blank" rel="noopener noreferrer">
+            <div class="card-icon" aria-hidden="true">📸</div>
+            <h3>Instagram</h3>
+            <p>Découvrez vos créations, réalisations et nouveautés.</p>
+          </a>
+
+          <a class="card" href="https://www.facebook.com/profile.php?id=61577975865829" target="_blank" rel="noopener noreferrer">
+            <div class="card-icon" aria-hidden="true">📘</div>
+            <h3>Facebook</h3>
+            <p>Suivez les annonces, promotions et publications de votre activité.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Emplacement -->
+    <section id="location">
+      <div class="container">
+        <div class="section-head">
+          <span>Emplacement</span>
+          <h2>Facile à trouver</h2>
+          <p>
+            Situé à Afir, en face d'Agroudif, près du marché Souk El Fellah.
+          </p>
+        </div>
+
+        <div class="location-wrap">
+          <div class="location-card">
+            <h3>Tasnim Solution</h3>
+            <p>
+              Un emplacement pratique pour recevoir nos clients et présenter nos services digitaux.
+            </p>
+
+           <div class="info-list">
+  
+  <!-- Adresse -->
+  <div class="info-row">
+    <div class="hero-icon" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24">
+        <use href="#icon-location"/>
+      </svg>
+    </div>
+    <div>
+      <strong>Adresse</strong><br>
+      Afir – En face d'Agroudif<br>
+      Près du marché Souk El Fellah
+    </div>
+  </div>
+  
+  <!-- Horaires -->
+  <div class="info-row">
+    <div class="hero-icon" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24">
+        <use href="#icon-clock"/>
+      </svg>
+    </div>
+    <div>
+      <strong>Horaires</strong><br>
+      Samedi au Jeudi<br>
+      08:00 - 22:00
+    </div>
+  </div>
+
+</div>
+          </div>
+
+          <div class="map-card">
+
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d526.2874913648221!2d3.9880844867717116!3d36.84176113491319!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128dc10062f09bb5%3A0xc48f9ca699a596b4!2sTasnim%20Solution!5e1!3m2!1sfr!2sdz!4v1776617161627!5m2!1sfr!2sdz" 
+            width="600" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            title="Plan d'accès à Tasnim Solution - Afir"
+            aria-label="Carte Google Maps indiquant l'emplacement à Afir, Souk El Fellah"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Appel à l'action (CTA) -->
+    <section id="cta">
+      <div class="container">
+        <div class="cta">
+          <h2>Besoin d'un service rapide et professionnel ?</h2>
+          <p>
+            Contactez Tasnim Solution dès maintenant pour vos travaux bureautiques,
+            services étudiants, créations web et demandes personnalisées.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/213670880739" target="_blank" rel="noopener noreferrer">Demander un devis</a>
+            <a class="btn btn-secondary" href="tel:+213670880739">Appeler maintenant</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Tasnim Solution — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
